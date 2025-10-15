@@ -1,0 +1,51 @@
+{
+  "experiment_params": {
+    "arrival_rate_kbps": 1300,
+    "duration": 300,
+    "service_rate": 50
+  },
+  "switch_metrics": {
+    "s1": {
+      "duration": 299.3475866317749,
+      "samples": 273,
+      "avg_queue_length": 185.93406593406593,
+      "max_queue_length": 202.0,
+      "total_packets": 57334,
+      "total_drops": 470,
+      "throughput": 191.5298554603886,
+      "drop_rate": 1.570081139749235,
+      "blocking_prob": 0.008197579097917466,
+      "avg_delay": 0.9707837218752563,
+      "utilization": 1.8593406593406592,
+      "avg_flows": 28.564102564102566
+    },
+    "s3": {
+      "duration": 299.416020154953,
+      "samples": 273,
+      "avg_queue_length": 185.94139194139194,
+      "max_queue_length": 202.0,
+      "total_packets": 57298,
+      "total_drops": 459,
+      "throughput": 191.36584599029567,
+      "drop_rate": 1.5329841060690723,
+      "blocking_prob": 0.008010750811546652,
+      "avg_delay": 0.9716540116088489,
+      "utilization": 1.8594139194139194,
+      "avg_flows": 28.542124542124544
+    },
+    "s2": {
+      "duration": 299.44837188720703,
+      "samples": 260,
+      "avg_queue_length": 377.6192307692308,
+      "max_queue_length": 408.0,
+      "total_packets": 364557,
+      "total_drops": 566,
+      "throughput": 1217.4285593955988,
+      "drop_rate": 1.8901421852218143,
+      "blocking_prob": 0.0015525692827184775,
+      "avg_delay": 0.3101777331038649,
+      "utilization": 3.776192307692308,
+      "avg_flows": 111.76153846153846
+    }
+  }
+}

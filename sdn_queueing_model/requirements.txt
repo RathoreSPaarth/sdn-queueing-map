@@ -1,0 +1,14 @@
+# Python Requirements for SDN Queueing Model
+
+# Core numerical libraries
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Plotting
+matplotlib>=3.4.0
+
+# Ryu SDN Framework (install with sudo pip3)
+# ryu>=4.34
+
+# Note: Mininet and Open vSwitch should be installed system-wide
+# sudo apt-get install mininet openvswitch-switch

@@ -1,0 +1,51 @@
+[
+  {
+    "buffer_size": 10,
+    "queue_length": 2.953576494028854,
+    "delay": 8.539167564822488,
+    "blocking_prob": 0.01030593485524281,
+    "throughput": 0.3458857636423783
+  },
+  {
+    "buffer_size": 20,
+    "queue_length": 3.274168921701914,
+    "delay": 9.431190730612043,
+    "blocking_prob": 0.00045654423818075547,
+    "throughput": 0.34716389639693296
+  },
+  {
+    "buffer_size": 30,
+    "queue_length": 3.3013173777884877,
+    "delay": 9.507842762304106,
+    "blocking_prob": 2.0790211323700993e-05,
+    "throughput": 0.3472204431984585
+  },
+  {
+    "buffer_size": 50,
+    "queue_length": 3.3032549976139602,
+    "delay": 9.51334937107475,
+    "blocking_prob": 4.322260939867505e-08,
+    "throughput": 0.3472231354876419
+  },
+  {
+    "buffer_size": 70,
+    "queue_length": 3.3032615960314793,
+    "delay": 9.513368221111712,
+    "blocking_prob": 8.9864848936617e-11,
+    "throughput": 0.3472231410848793
+  },
+  {
+    "buffer_size": 100,
+    "queue_length": 3.3032616151422562,
+    "delay": 9.513368275831127,
+    "blocking_prob": 8.519384742570573e-15,
+    "throughput": 0.34722314109653973
+  },
+  {
+    "buffer_size": 150,
+    "queue_length": 3.3032616151448306,
+    "delay": 9.513368275838513,
+    "blocking_prob": 1.6792120315758978e-21,
+    "throughput": 0.3472231410965408
+  }
+]

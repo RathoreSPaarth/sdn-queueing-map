@@ -1,0 +1,23 @@
+{
+  "s1": {
+    "flow_entries": 25,
+    "rx_packets": 11004,
+    "tx_packets": 11050,
+    "dropped_packets": 151,
+    "drop_rate": 1.3722282806252273
+  },
+  "s2": {
+    "flow_entries": 104,
+    "rx_packets": 44228,
+    "tx_packets": 45316,
+    "dropped_packets": 150,
+    "drop_rate": 0.33915166862620966
+  },
+  "s3": {
+    "flow_entries": 26,
+    "rx_packets": 10909,
+    "tx_packets": 10954,
+    "dropped_packets": 147,
+    "drop_rate": 1.3475112292602438
+  }
+}
